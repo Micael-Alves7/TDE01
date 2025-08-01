@@ -1,0 +1,14 @@
+C:\back-end aula-1\TDE01\bin\Debug\net9.0\TDE01.exe
+C:\back-end aula-1\TDE01\bin\Debug\net9.0\TDE01.deps.json
+C:\back-end aula-1\TDE01\bin\Debug\net9.0\TDE01.runtimeconfig.json
+C:\back-end aula-1\TDE01\bin\Debug\net9.0\TDE01.dll
+C:\back-end aula-1\TDE01\bin\Debug\net9.0\TDE01.pdb
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\TDE01.GeneratedMSBuildEditorConfig.editorconfig
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\TDE01.AssemblyInfoInputs.cache
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\TDE01.AssemblyInfo.cs
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\TDE01.csproj.CoreCompileInputs.cache
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\TDE01.dll
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\refint\TDE01.dll
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\TDE01.pdb
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\TDE01.genruntimeconfig.cache
+C:\back-end aula-1\TDE01\obj\Debug\net9.0\ref\TDE01.dll
